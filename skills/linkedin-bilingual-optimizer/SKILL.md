@@ -30,6 +30,13 @@ Always verify exact character counts against [character-limits-and-formatting.md
 3. **Recruiter SEO Alignment:** Prioritize primary search keywords in the Headline, Top 3 Pinned Skills, and the first 280 characters of `About` (above LinkedIn's *"See more"* fold). See [seo-skills-playbook.md](./references/seo-skills-playbook.md).
 4. **Natural Portuguese (PT-BR):** Apply `ptbr-career-humanizer` to every Portuguese file so sentences sound like a confident senior engineer speaking naturally — never telegraphic or AI-inflated.
 
+## Invocation & Default Behavior
+
+- **Slash command:** `/linkedin-bilingual-optimizer` (or `$linkedin-bilingual-optimizer` in Codex).
+- **If invoked with no arguments:** Automatically read `data/profile.json` and generate the full bilingual suite (`linkedin/pt/*`, `linkedin/en/*`, and `linkedin/skills_and_settings.md`) with programmatic character-count verification.
+- **If the user specifies a single section or language** (e.g., `/linkedin-bilingual-optimizer only About in PT-BR`), update only that target.
+- **If `data/profile.json` does not exist:** Inform the user and offer to run `/career-profile-ssot` first.
+
 ## Workflow
 
 ### Step 1: Load Profile & Strategy

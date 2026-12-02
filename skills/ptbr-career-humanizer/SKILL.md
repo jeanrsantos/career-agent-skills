@@ -21,6 +21,12 @@ AI-generated career copy in Portuguese consistently falls into **two opposite tr
 
 **Calibration Principle:** *Aim at the natural band, not the opposite pole.* Cut inflated adjectives, NEVER amputate essential Portuguese articles and prepositions.
 
+## Invocation & Default Behavior
+
+- **Slash command:** `/ptbr-career-humanizer` (or `$ptbr-career-humanizer` in Codex).
+- **If invoked with a specific file path or pasted text:** Audit and refactor that exact target, showing key telegraphic/AI-slop fixes applied.
+- **If invoked with no arguments:** Automatically scan the workspace for Portuguese career artifacts (`data/profile.json` `_pt` fields, `resumes/base_pt.*`, `linkedin/pt/*`, and recent `resumes/tailored/*/resume_pt.*`), report detected telegraphic phrasing or AI clichés, and apply clean in-place refactors while preserving all bold tags, metrics, and LaTeX/HTML markup.
+
 ## Mandatory Rules
 
 ### 1. Prohibit Telegraphic Syntax (Restore Determiners)

@@ -27,6 +27,13 @@ All generated resumes MUST adhere to these non-negotiable engineering layout rul
 4. **Section Dividers:** Uppercase / small-caps bold titles with a solid black bottom rule (`border-bottom: 0.8pt solid #000000;` / `\titlerule`).
 5. **Scannable Impact Bullets:** Classic dot bullets (`•`), justified text, starting with a **bold 2–4 word category tag** followed by a colon (`<strong>Category:</strong>` / `\textbf{Category:}`), enabling 6-second recruiter scanning.
 
+## Invocation & Default Behavior
+
+- **Slash command:** `/resume-latex-engine` (or `$resume-latex-engine` in Codex).
+- **If invoked with no arguments:** Automatically read `data/profile.json` and compile all 6 base files (`resumes/base_pt.{tex,html,md}` and `resumes/base_en.{tex,html,md}`).
+- **If the user specifies a language or format** (e.g., `/resume-latex-engine only PT-BR HTML`), generate only the requested targets.
+- **If `data/profile.json` does not exist:** Inform the user and ask whether to run `/career-profile-ssot` first to audit and build the SSoT.
+
 ## Workflow
 
 ### Step 1: Load the SSoT and Templates

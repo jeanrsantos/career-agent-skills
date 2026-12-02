@@ -19,10 +19,17 @@ Use this skill to transform fragmented resumes, LinkedIn PDFs, and raw career no
 - The user wants to audit inconsistencies across languages, timelines, seniority labels, or metrics.
 - The user adds a new job, promotion, project, or quantified achievement that must propagate cleanly across all resumes and profiles.
 
+## Invocation & Default Behavior
+
+- **Slash command:** `/career-profile-ssot` (or `$career-profile-ssot` in Codex).
+- **If invoked with no arguments:** Automatically scan the workspace root (and `inputs/` or `data/` if present) for LinkedIn PDF exports, existing resumes (`.pdf`, `.md`, `.tex`, `.html`, `.docx`), or an existing `data/profile.json`.
+  - If source files are found, immediately ingest them and present the **Bilingual & Positioning Audit Report** before writing or updating `data/profile.json`.
+  - If no source files are found, ask the user to either drop their LinkedIn PDF / old resume into the workspace or paste their work history directly in the chat.
+
 ## Workflow
 
 ### Step 1: Ingest Raw Career Artifacts
-1. Read all available inputs in the user's workspace (e.g., LinkedIn PDFs, existing `.md`/`.tex`/`.html` resumes, existing `data/profile.json`, or pasted notes).
+1. Read all available inputs in the user's workspace (workspace root, `inputs/`, existing `data/profile.json`, or pasted notes).
 2. Extract:
    - Contact details and public links (LinkedIn, GitHub, portfolio).
    - Target seniority and roles (in both `PT-BR` and `EN-US`).

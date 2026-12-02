@@ -19,6 +19,13 @@ Tailoring means **reframing, prioritizing, and surfacing relevant verified proof
 - Every claim in the tailored resume MUST trace back to `data/profile.json` or an explicit clarification confirmed by the user in the conversation.
 - If the JD requires a skill that is missing or only adjacent in `data/profile.json`, flag the gap honestly in your fit analysis and ask the user whether they have real hands-on experience with it before including it.
 
+## Invocation & Default Behavior
+
+- **Slash command:** `/job-tailoring-and-outreach` (or `$job-tailoring-and-outreach` in Codex).
+- **If invoked with a Job Description (pasted text, file path, or URL):** Immediately read `data/profile.json`, run the Fit & Gap Analysis, compile the tailored resumes in `resumes/tailored/<company-role-slug>/`, and generate `outreach.md`.
+- **If invoked with no arguments:** Ask the user to paste the Job Description (plus target language — PT-BR, EN-US, or both — and recruiter name/email if available).
+- **If `data/profile.json` does not exist:** Inform the user and offer to run `/career-profile-ssot` first.
+
 ## Workflow
 
 ### Step 1: Parse the Job Description & Run Fit Analysis
