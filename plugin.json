@@ -1,0 +1,11 @@
+{
+  "name": "career-agent-skills",
+  "displayName": "Career Agent Skills",
+  "version": "1.0.0",
+  "description": "Modular bilingual (PT-BR & EN-US) career engineering skills for AI agents: profile SSoT auditing, classic LaTeX/HTML ATS resume compilation, LinkedIn SEO optimization, on-demand job tailoring, and natural Brazilian Portuguese anti-telegraphic copywriting.",
+  "suggestedPrompts": [
+    "Audit my LinkedIn PDF exports and build a bilingual data/profile.json Single Source of Truth",
+    "Compile my base resumes in PT-BR and EN-US using the classic LaTeX and print-ready HTML templates",
+    "Tailor my resume and write a bilingual cover email for this Job Description"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "personal": {
+    "name": "Alex Rivera",
+    "email": "alex.rivera@example.com",
+    "phone": "+55 (11) 90000-0000",
+    "location": {
+      "city": "São Paulo",
+      "state": "SP",
+      "country_pt": "Brasil",
+      "country_en": "Brazil",
+      "work_mode_pt": "100% Remoto",
+      "work_mode_en": "100% Remote"
+    },
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/alexrivera-example",
+      "github": "https://github.com/alexrivera-example"
+    }
+  },
+  "targeting": {
+    "current_seniority": "Senior / Tech Lead",
+    "target_roles_pt": [
+      "Engenheiro de Software Sênior (Backend / Sistemas Distribuídos)",
+      "Líder Técnico / Tech Lead"
+    ],
+    "target_roles_en": [
+      "Senior Software Engineer (Backend / Distributed Systems)",
+      "Tech Lead / Staff Software Engineer"
+    ],
+    "primary_stack": [
+      "Java 21",
+      "Spring Boot",
+      "Go",
+      "Apache Kafka",
+      "PostgreSQL",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "TDD",
+      "Clean Architecture"
+    ],
+    "secondary_ai_stack": [
+      "AI Agent Architecture",
+      "LLM API Integration",
+      "Tool/Function Calling",
+      "RAG"
+    ]
+  },
+  "summary": {
+    "summary_pt": "Engenheiro de Software Sênior e Líder Técnico com mais de 6 anos de experiência em backend, especializado no ecossistema Java, Go e arquiteturas distribuídas na AWS. Experiência sólida na decomposição de monólitos para microsserviços orientados a eventos com Apache Kafka, otimização de bancos relacionais, liderança técnica de squads e construção de fluxos com agentes de IA.",
+    "summary_en": "Senior Software Engineer and Tech Lead with 6+ years of backend engineering experience specializing in Java, Go, and distributed systems on AWS. Proven track record decomposing monoliths into event-driven microservices with Apache Kafka, tuning relational databases, leading engineering squads, and building autonomous AI agent workflows."
+  },
+  "tech_categories": [
+    {
+      "label_pt": "Core & Backend",
+      "label_en": "Core & Backend",
+      "items_pt": "Java (17, 21), Spring Boot, Go (Golang), Concorrência & Multi-threading",
+      "items_en": "Java (17, 21), Spring Boot, Go (Golang), Concurrency & Multi-threading"
+    },
+    {
+      "label_pt": "Arquitetura & Mensageria",
+      "label_en": "Architecture & Messaging",
+      "items_pt": "Microsserviços, Apache Kafka, RabbitMQ, APIs RESTful, DDD, Arquitetura Hexagonal, TDD",
+      "items_en": "Microservices, Apache Kafka, RabbitMQ, RESTful APIs, DDD, Hexagonal Architecture, TDD"
+    },
+    {
+      "label_pt": "Bancos de Dados & Cloud",
+      "label_en": "Databases & Cloud",
+      "items_pt": "PostgreSQL, Redis, AWS (EC2, S3, RDS, SQS), Docker, Kubernetes, CI/CD",
+      "items_en": "PostgreSQL, Redis, AWS (EC2, S3, RDS, SQS), Docker, Kubernetes, CI/CD"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "acme_cloud_payments",
+      "company": "Acme Cloud Payments",
+      "client_context_pt": "",
+      "client_context_en": "",
+      "role_pt": "Engenheiro de Software Sênior",
+      "role_en": "Senior Software Engineer",
+      "period_pt": "04/2023 – Presente",
+      "period_en": "04/2023 – Present",
+      "duration_pt": "",
+      "duration_en": "",
+      "location_pt": "Remoto, Brasil",
+      "location_en": "Remote, Brazil",
+      "stack": ["Java 21", "Spring Boot", "Apache Kafka", "PostgreSQL", "Redis", "AWS"],
+      "linkedin_top_skills": ["Java", "Spring Boot", "Apache Kafka", "Microservices", "AWS"],
+      "achievements": [
+        {
+          "category_pt": "Pipeline de Alta Escala",
+          "category_en": "High-Throughput Event Pipeline",
+          "text_pt": "Projetei e implementei um pipeline orientado a eventos com Apache Kafka para processar mais de 500 mil transações diárias, reduzindo a latência p99 em 42% sem perda de mensagens.",
+          "text_en": "Designed and implemented an event-driven Apache Kafka pipeline processing 500k+ daily transactions, cutting p99 latency by 42% with zero message loss.",
+          "keywords": ["Apache Kafka", "Event-Driven", "Latency", "High Volume", "Java"]
+        },
+        {
+          "category_pt": "Otimização de Banco de Dados",
+          "category_en": "Database Performance Tuning",
+          "text_pt": "Reestruturei as consultas críticas e os índices compostos no PostgreSQL, reduzindo o consumo médio de CPU em 35% durante os horários de pico.",
+          "text_en": "Refactored critical SQL queries and composite indexes in PostgreSQL, lowering peak-hour database CPU utilization by 35%.",
+          "keywords": ["PostgreSQL", "Performance Tuning", "SQL", "Indexing"]
+        }
+      ]
+    },
+    {
+      "id": "northstar_logistics",
+      "company": "NorthStar Logistics Tech",
+      "client_context_pt": "Plataforma de gestão de fretes B2B",
+      "client_context_en": "B2B Freight Management Platform",
+      "role_pt": "Líder Técnico (Tech Lead)",
+      "role_en": "Tech Lead",
+      "period_pt": "01/2021 – 03/2023",
+      "period_en": "01/2021 – 03/2023",
+      "duration_pt": "2 anos e 2 meses",
+      "duration_en": "2 years 2 months",
+      "location_pt": "São Paulo, Brasil",
+      "location_en": "São Paulo, Brazil",
+      "stack": ["Java 17", "Spring Boot", "Docker", "AWS", "PostgreSQL", "TDD"],
+      "linkedin_top_skills": ["Technical Leadership", "Java", "AWS", "Docker", "PostgreSQL"],
+      "achievements": [
+        {
+          "category_pt": "Liderança Técnica & Qualidade",
+          "category_en": "Technical Leadership & Quality",
+          "text_pt": "Liderei uma squad de 5 engenheiros na adoção de TDD e revisão arquitetural contínua, elevando a cobertura de testes para 82% e reduzindo os incidentes em produção em 45%.",
+          "text_en": "Led a 5-engineer squad adopting TDD and structured architectural reviews, raising test coverage to 82% and cutting production incidents by 45%.",
+          "keywords": ["Tech Lead", "TDD", "Code Review", "Quality", "Mentorship"]
+        },
+        {
+          "category_pt": "Migração para Cloud (AWS)",
+          "category_en": "AWS Cloud Migration",
+          "text_pt": "Conduzi a migração de 6 serviços legados para contêineres Docker na AWS, reduzindo os custos mensais de infraestrutura em 28%.",
+          "text_en": "Led the migration of 6 legacy services to containerized workloads on AWS, reducing monthly infrastructure spend by 28%.",
+          "keywords": ["AWS", "Docker", "Cloud Migration", "Cost Optimization"]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution_pt": "Universidade Exemplo de Tecnologia",
+      "institution_en": "Example University of Technology",
+      "degree_pt": "Bacharelado em Ciência da Computação",
+      "degree_en": "Bachelor's Degree in Computer Science",
+      "period": "2016 – 2020"
+    }
+  ],
+  "languages": [
+    {
+      "language_pt": "Português",
+      "language_en": "Portuguese",
+      "level_pt": "Nativo",
+      "level_en": "Native"
+    },
+    {
+      "language_pt": "Inglês",
+      "language_en": "English",
+      "level_pt": "Avançado / Fluente",
+      "level_en": "Fluent / Professional Working Proficiency"
+    }
+  ]
+}

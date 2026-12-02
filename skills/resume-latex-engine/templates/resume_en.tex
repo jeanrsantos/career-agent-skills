@@ -1,0 +1,123 @@
+%-------------------------
+% Classic ATS-Optimized Engineering Resume (EN-US)
+% Based on the Jake Gutierrez Overleaf standard (MIT License)
+% Compatible with Overleaf & TeXLive (pdflatex)
+%-------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Classic sharp serif typography
+\usepackage{sourceserifpro}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% High-density margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section title formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Ensure generated PDF is machine-readable / ATS-parseable
+\pdfgentounicode=1
+
+% Custom macros
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape {{FULL_NAME}}} \\ \vspace{4pt}
+    \small \href{{{LINKEDIN_URL}}}{LinkedIn} $|$
+    \href{{{GITHUB_URL}}}{GitHub} $|$
+    \href{mailto:{{EMAIL}}}{{{EMAIL}}} $|$
+    {{PHONE}} $|$
+    {{CITY_STATE}} -- Brazil
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+\small{
+{{SUMMARY_EN}}
+}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{{{CATEGORY_1_EN}}}{: {{ITEMS_1_EN}}} \\
+     \textbf{{{CATEGORY_2_EN}}}{: {{ITEMS_2_EN}}} \\
+     \textbf{{{CATEGORY_3_EN}}}{: {{ITEMS_3_EN}}}
+    }}
+ \end{itemize}
+
+%-----------PROFESSIONAL EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {{{ROLE_EN}}}{{{PERIOD_EN}}}
+      {{{COMPANY}} ({{CLIENT_CONTEXT_EN}})}{{{LOCATION_EN}}}
+      \resumeItemListStart
+        \resumeItem{\textbf{{{ACHIEVEMENT_CATEGORY_EN}}:} {{ACHIEVEMENT_TEXT_EN}}}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {{{DEGREE_EN}}}{{{EDUCATION_PERIOD}}}
+      {{{INSTITUTION_EN}}}{Brazil}
+  \resumeSubHeadingListEnd
+
+\end{document}
